@@ -1,0 +1,1 @@
+[tool.pytest.ini_options]\ntestpaths = [\"tests\"]\npython_files = \"test_*.py\"\npython_classes = \"Test*\"\npython_functions = \"test_*\"\n\n[tool.coverage.run]\nomit = [\n    \"*/tests/*\",\n    \"*/site-packages/*\",\n]\n"
